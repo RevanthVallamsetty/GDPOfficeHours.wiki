@@ -8,7 +8,7 @@
 
 **Motivation and Improvements for the client:**  This application system helps the advisors to analyze and update the schedules easily even in the emergency times because advisors are taking a lot of effort in displaying and updating their schedules and notifying the students by using paper. Students who need to contact advisors may or may not have professor email id, so this system helps the students to book their appointments directly from the application by sending messages and voice mails. This application helps in reducing the communication gap between the advisors and the student. This system should not allow to book two appointments at the same time and reduces the wastage of paper. Authentication in the application provides security for the data. 
 
-The following link contains description of  [Functional Requirements](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements)
+The following link contains description of  [Functional Requirements](https://github.com/RevanthVallamsetty/GDPOfficeHours/wiki/Functional-Requirements)
 
 **Roles and Responsibilities:** <br>
 
